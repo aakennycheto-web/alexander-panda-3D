@@ -1,0 +1,14 @@
+# Entorno virtual
+pandas3d_env/
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# IDE / editor
+.vscode/
